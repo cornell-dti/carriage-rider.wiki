@@ -16,3 +16,4 @@ Fetches a list of rides that have already occurred from the backend by using the
 Fetches a list of upcoming rides from the backend by using the baseUrl of `[config]` and rider id from `[authProvider]` using a HTTP GET request. Upcoming rides are sorted and displayed in order of their start time.
 
 ### createRide
+Creates a ride in the backend by an HTTP POST request with the following fields: the location id if it for an already existing location or the  location name for a newly inputted location `[startLocation]` and `[endLocation]`, a DateTime string converted into UTC time zone `[startTime]` and `[endTime]`.

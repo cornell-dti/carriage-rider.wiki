@@ -1,4 +1,4 @@
 - [Home](./Home)
 - [Documentation](./Documentation)
-  - [RidesProvider Documentation](./RidesProvider)
+  - [RidesProvider Documentation](./RidesProvider-Documentation)
 

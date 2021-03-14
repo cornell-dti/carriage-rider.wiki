@@ -6,11 +6,13 @@ RidesProvider is a Provider class that manages rides retrieved from the backend 
 Fetches past rides, upcoming rides, and current ride from the backend. Uses AppConfig `[config]` and AuthProvider `[authProvider]` to pass in as arguments for each ride helper function: `fetchCurrentRide`, `fetchPastRides`, and `fetchUpcomingRides`. It notifies the client if the object containing rides may have changed.
 
 ### fetchCurrentRide
-Fetches the most current ride from the backend by using the baseUrl of `[config]` and the rider id from `[authProvider]`.
+Fetches the most current ride from the backend by using the baseUrl of `[config]` and the rider id from `[authProvider]` using a HTTP GET request.
 The current ride that is retrieved from the backend is the soonest ride within the next 30 minutes for the rider with the associated id (if it exists).
 
 ### fetchPastRides
+Fetches a list of rides that have already occurred from the backend by using the baseUrl of `[config]` and rider id from `[authProvider]` using a HTTP GET request. Past rides are sorted and displayed in order of their initial start time.
 
 ### fetchUpcomingRides
+Fetches a list of upcoming rides from the backend by using the baseUrl of `[config]` and rider id from `[authProvider]` using a HTTP GET request. Upcoming rides are sorted and displayed in order of their start time.
 
 ### createRide

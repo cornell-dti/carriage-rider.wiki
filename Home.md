@@ -2,4 +2,4 @@ Welcome to the [carriage-rider](https://github.com/cornell-dti/carriage-rider) w
  
 This wiki will showcase our documentation.
 
--[Documentation](./Documentation)
+- [Documentation](./Documentation)
